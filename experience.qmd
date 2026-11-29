@@ -8,7 +8,21 @@ title: "Experience & Education"
 
 ::: {.tl-item}
 ::: {.tl-when}
-June 2024 to present
+November 2026 to Present
+:::
+
+### Financial Applications Business Analyst Senior
+
+::: {.tl-where}
+General Dynamics Electric Boat, Groton, CT
+:::
+
+- Lead development of data-driven financial tools and dashboards that turn labor, billing, and project data into actionable insights for Finance stakeholders.
+- Drive digital transformation efforts across Finance, partnering with cross-functional teams to define reporting requirements and modernize analytics.
+  
+::: {.tl-item}
+::: {.tl-when}
+June 2024 to November 2026
 :::
 
 ### Financial Applications Business Analyst
@@ -17,12 +31,11 @@ June 2024 to present
 General Dynamics Electric Boat, Groton, CT
 :::
 
-- Leads development of data-driven tools that turn complex financial data into actionable insight for stakeholders.
-- Supports and leads digital transformation efforts across the Finance organization.
-- Extracts, analyzes, and models large datasets to support reporting and decision-making, building and maintaining interactive and exploratory dashboards and reports.
-- Developed a labor detail dashboard integrating six years of data for more than 30,000 employees, enabling faster trend analysis and better decisions at every management level to optimize production and delivery.
-- Supports Oracle financial processes, including project setup, SQL querying, and billing, and produces accurate, timely financial reports for cross-functional teams.
-- Supports SOX control processes and narrative development.
+- Developed a labor detail dashboard integrating 6 years of data for 30,000+ employees, enabling time-saving trend analysis for management at all levels.
+- Extracted, analyzed, and modeled large datasets with SQL to build and maintain interactive and exploratory Power BI dashboards and reports.
+- Supported Oracle EBS processes (project setup, SQL querying, billing) and distributed accurate, timely financial reports to cross-functional teams.
+- Supported SOX control processes and narrative development.Supported and led digital transformation efforts across the Finance organization.
+
 :::
 
 ::: {.tl-item}
@@ -86,7 +99,7 @@ January 2026 to May 2027 (expected)
 Boston University, Boston, MA
 :::
 
-Relevant coursework: Business Analytics Foundations, Financial Concepts, Enterprise Risk Analytics, Big Data and Cloud Analytics for Business.
+Relevant coursework: Business Analytics Foundations, Financial Concepts, Enterprise Risk Analytics, Big Data and Cloud Analytics for Business, Data Mining for Business Analytics.
 :::
 
 ::: {.tl-item}
@@ -105,4 +118,4 @@ Relevant coursework: Modeling and Data Analysis, Computational Data Intelligence
 
 :::
 
-[Download my resume (PDF)](assets/Katie_Bowles_Resume.pdf){.btn-rose download="Katie_Bowles_Resume.pdf"}
+[Download my resume (PDF)](assets/Resume%20(2).pdf.pdf){.btn-rose download="Katie_Bowles_Resume.pdf"}

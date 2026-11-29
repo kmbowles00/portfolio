@@ -12,6 +12,7 @@ image: thumbnail.svg
 **Timeline:** August 2023 to April 2024
 
 **Tools:** Python, APIs
+**Project Publication:** [View the project](https://digital.wpi.edu/concern/student_works/j098zg629?locale=en)
 
 <!-- TODO: **Role:** e.g., team member / lead, advisor name, team size -->
 :::
