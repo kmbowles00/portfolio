@@ -28,7 +28,7 @@ In my spare time, I enjoy exploring new data visualization techniques when I am 
 
 ## What I Work On
 
-- **Dashboards and Reporting.** Interactive and exploratory reporting developement in Power BI and ALteryx that stakeholders use to track and understand KPIs.
+- **Dashboards and Reporting.** Interactive and exploratory reporting developement in Power BI and Alteryx that stakeholders use to track and understand KPIs.
 - **Financial Systems.** Oracle support, SQL querying, and billing support, in addition to ensuring accurate, timely, and reliable information for decision-making.
 - **Data Analysis and Modeling.** Python, R, SQL, and DAX for extracting, analyzing, and modeling large datasets.
 - **Controls.** Support for SOX control processes and narrative development.
