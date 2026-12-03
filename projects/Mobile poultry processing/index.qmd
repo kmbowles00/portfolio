@@ -1,0 +1,35 @@
+---
+title: "Mobile Poultry Processing on Nantucket"
+description: "A research project in collaboration and support of the non-profit Sustainable Nantucket with the intent of developing a plan to mobile poultry processing."
+date: 2022-12-01
+categories: [Research, Interviews, Analysis]
+image: image.png
+---
+
+::: {.project-meta}
+**Institution:** Worcester Polytechnic Institute, Worcester, MA
+
+**Location:** Nantucket, MA
+
+**Timeline:** October 2022 to December 2022
+
+**Tools:** Google Suite
+
+**Project Publication:** [View the project](https://wp.wpi.edu/sustainabilitycompetition15/2023/04/06/ug07-mobile-poultry-processing-on-nantucket/)
+
+**Role:** Researcher and Analyst
+
+:::
+
+## Overview
+
+The goal of this project was to create a plan and set of materials for the nonprofit Sustainable Nantucket to use to negotiate with the Nantucket Board of Health and other entities for the approval and implementation of a mobile poultry processing unit (MPPU) to encourage sustainable poultry farming on Nantucket. We observed an MPPU in operation on Martha’s Vineyard and evaluated regulations, farmer interest, operational logistics, and estimated costs on Nantucket. 
+
+The research concluded there is sufficient farmer interest to proceed and recommended the type of MPPU Sustainable Nantucket should consider purchasing and implementing. We developed a financial plan, operating manual, and other materials to help Sustainable Nantucket achieve regulatory approval at the state and local levels.
+
+## What I did
+
+- Conducted community research and interviews.
+- Developed a financial plan and operating manual for the MPPU.
+- Collected materials to support regulatory approvals at state and local levels.
+- Presented findings and recommendations on local broadcasting networks.
