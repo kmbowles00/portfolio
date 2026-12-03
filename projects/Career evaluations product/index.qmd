@@ -1,0 +1,33 @@
+---
+title: "Career Evaluations Product"
+description: "A research project analyzing job postingdata to evaluate analyst career paths by extracting insights and trends using Python."
+date: 2026-01-10
+categories: [Python, Quarto Site Creation, Analysis, Research]
+image: image.png
+---
+
+::: {.project-meta}
+**Institution:** Boston University - Metropolitan College, Boston, MA
+
+**Timeline:** September 2026 to October 2026
+
+**Tools:** Python, Quarto, GitHub
+
+**Project Publication:** [View the project](https://fuadbbv.github.io/ad688-career-evaluation-group1/)
+
+**Role:** Researcher and Data Analyst
+
+:::
+
+## Overview
+
+Students finishing an analytics degree face a market that looks uniform from the outside and is not. Job titles overlap, postings list long and inconsistent skill requirements, and the same title can mean very different work in different industries. A candidate deciding where to apply has no structured way to identify which industry rewards their current profile, which skills would raise their employment chances most, and what compensation and location trade-offs they are actually facing.
+
+The deliverable for this projectis a career evaluation product for a job seeker, not a general labor-market report. Every analysis in this project is included because it helps applicants decide where to apply, what to learn next, and how to position themselves for BI/Data Analyst roles in NAICS 523.
+
+## What I did
+
+- Established market baselines.
+- Created a visual theme.
+- Identified final recommendations.
+- Performed site requirement checking and testing.

@@ -10,7 +10,7 @@ title: "Project title"
 description: "One sentence a recruiter can skim: what you built, for whom, and the result."
 date: 2026-01-01          # drives sort order on the Projects page
 categories: [Python, Dashboard, Finance]   # tools/themes; used as tags on the card
-image: thumbnail2.png
+image: tumbnail2.png
 ---
 
 ::: {.project-meta}
