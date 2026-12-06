@@ -4,7 +4,7 @@
     "href": "projects/wpi-dataviz-cultures/index.html",
     "title": "Data Visualization Analysis Across Cultures",
     "section": "",
-    "text": "Institution: Worcester Polytechnic Institute, Worcester, MA\nTimeline: August 2023 to April 2024\nTools: Python, APIs Project Publication: View the project"
+    "text": "Institution: Worcester Polytechnic Institute, Worcester, MA\nTimeline: August 2023 to April 2024\nTools: Python, APIs\nProject Publication: View the project\nRole: Researcher and Data Analyst"
   },
   {
     "objectID": "projects/wpi-dataviz-cultures/index.html#overview",
@@ -19,6 +19,27 @@
     "title": "Data Visualization Analysis Across Cultures",
     "section": "What I did",
     "text": "What I did\n\nUsed APIs and algorithms to collect data visualizations from a range of cultures and analyze them.\nScraped color and language information from the collected visualizations and their associated websites using Python."
+  },
+  {
+    "objectID": "projects/Career evaluations product/index.html",
+    "href": "projects/Career evaluations product/index.html",
+    "title": "Career Evaluations Product",
+    "section": "",
+    "text": "Institution: Boston University - Metropolitan College, Boston, MA\nTimeline: September 2026 to October 2026\nTools: Python, Quarto, GitHub\nProject Publication: View the project\nRole: Researcher and Data Analyst"
+  },
+  {
+    "objectID": "projects/Career evaluations product/index.html#overview",
+    "href": "projects/Career evaluations product/index.html#overview",
+    "title": "Career Evaluations Product",
+    "section": "Overview",
+    "text": "Overview\nStudents finishing an analytics degree face a market that looks uniform from the outside and is not. Job titles overlap, postings list long and inconsistent skill requirements, and the same title can mean very different work in different industries. A candidate deciding where to apply has no structured way to identify which industry rewards their current profile, which skills would raise their employment chances most, and what compensation and location trade-offs they are actually facing.\nThe deliverable for this projectis a career evaluation product for a job seeker, not a general labor-market report. Every analysis in this project is included because it helps applicants decide where to apply, what to learn next, and how to position themselves for BI/Data Analyst roles in NAICS 523."
+  },
+  {
+    "objectID": "projects/Career evaluations product/index.html#what-i-did",
+    "href": "projects/Career evaluations product/index.html#what-i-did",
+    "title": "Career Evaluations Product",
+    "section": "What I did",
+    "text": "What I did\n\nEstablished market baselines.\nCreated a visual theme.\nIdentified final recommendations.\nPerformed site requirement checking and testing."
   },
   {
     "objectID": "index.html",
@@ -39,7 +60,7 @@
     "href": "index.html#what-i-work-on",
     "title": "Katie Bowles",
     "section": "What I Work On",
-    "text": "What I Work On\n\nDashboards and Reporting. Interactive and exploratory reporting developement in Power BI and ALteryx that stakeholders use to track and understand KPIs.\nFinancial Systems. Oracle support, SQL querying, and billing support, in addition to ensuring accurate, timely, and reliable information for decision-making.\nData Analysis and Modeling. Python, R, SQL, and DAX for extracting, analyzing, and modeling large datasets.\nControls. Support for SOX control processes and narrative development."
+    "text": "What I Work On\n\nDashboards and Reporting. Interactive and exploratory reporting developement in Power BI and Alteryx that stakeholders use to track and understand KPIs.\nFinancial Systems. Oracle support, SQL querying, and billing support, in addition to ensuring accurate, timely, and reliable information for decision-making.\nData Analysis and Modeling. Python, R, SQL, and DAX for extracting, analyzing, and modeling large datasets.\nControls. Support for SOX control processes and narrative development."
   },
   {
     "objectID": "index.html#highlights",
@@ -119,10 +140,31 @@
     "text": "Elsewhere\n\nLinkedIn \nGitHub"
   },
   {
+    "objectID": "projects/Mobile poultry processing/index.html",
+    "href": "projects/Mobile poultry processing/index.html",
+    "title": "Mobile Poultry Processing on Nantucket",
+    "section": "",
+    "text": "Institution: Worcester Polytechnic Institute, Worcester, MA\nLocation: Nantucket, MA\nTimeline: October 2022 to December 2022\nTools: Google Suite\nProject Publication: View the project\nRole: Researcher and Analyst"
+  },
+  {
+    "objectID": "projects/Mobile poultry processing/index.html#overview",
+    "href": "projects/Mobile poultry processing/index.html#overview",
+    "title": "Mobile Poultry Processing on Nantucket",
+    "section": "Overview",
+    "text": "Overview\nThe goal of this project was to create a plan and set of materials for the nonprofit Sustainable Nantucket to use to negotiate with the Nantucket Board of Health and other entities for the approval and implementation of a mobile poultry processing unit (MPPU) to encourage sustainable poultry farming on Nantucket. We observed an MPPU in operation on Martha’s Vineyard and evaluated regulations, farmer interest, operational logistics, and estimated costs on Nantucket.\nThe research concluded there is sufficient farmer interest to proceed and recommended the type of MPPU Sustainable Nantucket should consider purchasing and implementing. We developed a financial plan, operating manual, and other materials to help Sustainable Nantucket achieve regulatory approval at the state and local levels."
+  },
+  {
+    "objectID": "projects/Mobile poultry processing/index.html#what-i-did",
+    "href": "projects/Mobile poultry processing/index.html#what-i-did",
+    "title": "Mobile Poultry Processing on Nantucket",
+    "section": "What I did",
+    "text": "What I did\n\nConducted community research and interviews.\nDeveloped a financial plan and operating manual for the MPPU.\nCollected materials to support regulatory approvals at state and local levels.\nPresented findings and recommendations on local broadcasting networks."
+  },
+  {
     "objectID": "projects/index.html",
     "href": "projects/index.html",
     "title": "Projects",
     "section": "",
-    "text": "Data Visualization Analysis Across Cultures\n\n\n\nPython\n\nWeb scraping\n\nAPIs\n\nResearch\n\n\n\nA research project collecting and analyzing data visualizations from non-WEIRD cultures, extracting color and language information with Python.\n\n\n\nApr 30, 2024\n\n\n\n\n\n\nNo matching items"
+    "text": "Career Evaluations Product\n\n\n\nPython\n\nQuarto Site Creation\n\nAnalysis\n\nResearch\n\n\n\nA research project analyzing job postingdata to evaluate analyst career paths by extracting insights and trends using Python.\n\n\n\nJan 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nData Visualization Analysis Across Cultures\n\n\n\nPython\n\nWeb scraping\n\nAPIs\n\nResearch\n\n\n\nA research project collecting and analyzing data visualizations from non-WEIRD cultures, extracting color and language information with Python.\n\n\n\nApr 30, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nMobile Poultry Processing on Nantucket\n\n\n\nResearch\n\nInterviews\n\nAnalysis\n\n\n\nA research project in collaboration and support of the non-profit Sustainable Nantucket with the intent of developing a plan to mobile poultry processing.\n\n\n\nDec 1, 2022\n\n\n\n\n\n\nNo matching items"
   }
 ]
