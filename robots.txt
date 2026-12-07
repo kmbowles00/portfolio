@@ -1,1 +1,1 @@
-Sitemap: https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPO/sitemap.xml
+Sitemap: https://kmbowles00.github.io/portfolio/sitemap.xml
