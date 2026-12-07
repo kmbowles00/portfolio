@@ -21,13 +21,8 @@ image: image.png
 
 ## Overview
 
-Students finishing an analytics degree face a market that looks uniform from the outside and is not. Job titles overlap, postings list long and inconsistent skill requirements, and the same title can mean very different work in different industries. A candidate deciding where to apply has no structured way to identify which industry rewards their current profile, which skills would raise their employment chances most, and what compensation and location trade-offs they are actually facing.
+Students finishing an analytics degree face a job market that appears uniform from the outside but is not. Job titles overlap, postings list long and inconsistent skill requirements, and the same title can mean very different work in different industries. As a result, a candidate deciding where to apply has no structured way to determine which industry best rewards their current profile, which skills would most improve their employment chances, or what compensation and location trade-offs they are likely to face.
 
-The deliverable for this projectis a career evaluation product for a job seeker, not a general labor-market report. Every analysis in this project is included because it helps applicants decide where to apply, what to learn next, and how to position themselves for BI/Data Analyst roles in NAICS 523.
+The deliverable for this project is a career evaluation product for job seekers, not a general labor-market report. Every analysis included here serves a specific purpose: helping applicants decide where to apply, what to learn next, and how to position themselves for BI/Data Analyst roles in NAICS 523.
 
-## What I did
-
-- Established market baselines.
-- Created a visual theme.
-- Identified final recommendations.
-- Performed site requirement checking and testing.
+To build this product, we first established market baselines to ground the analysis in the current landscape of BI/Data Analyst roles. We then created a visual theme to present the findings clearly and consistently, and we identified final recommendations that translate the analysis into actionable guidance for job seekers. Finally, we performed site requirement checking and testing to confirm that the finished product met its specifications and functioned as intended.
