@@ -45,3 +45,7 @@ format:
     smooth-scroll: true
     link-external-newwindow: true
     email-obfuscation: javascript
+.left-bullets ul {
+  text-align: left;
+  display: inline-block; /* Keeps the list block centered while left-aligning text */
+}
