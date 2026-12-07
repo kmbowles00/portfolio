@@ -1,38 +1,31 @@
 [
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
+    "objectID": "projects/wpi-dataviz-cultures/index.html",
+    "href": "projects/wpi-dataviz-cultures/index.html",
+    "title": "Data Visualization Analysis Across Cultures",
     "section": "",
-    "text": "I’m happy to talk about analytics, financial reporting, or opportunities. The best way to reach me is through email at kmbowles0@outlook.com.\nEmail Me (kmbowles0 at outlook dot com) Download Resume (PDF)"
+    "text": "Institution: Worcester Polytechnic Institute, Worcester, MA\nTimeline: August 2023 to April 2024\nTools: Python, APIs\nProject Publication: View the project\nRole: Researcher and Data Analyst"
   },
   {
-    "objectID": "contact.html#elsewhere",
-    "href": "contact.html#elsewhere",
-    "title": "Contact",
-    "section": "Elsewhere",
-    "text": "Elsewhere\n\nLinkedIn \nGitHub"
-  },
-  {
-    "objectID": "projects/Mobile poultry processing/index.html",
-    "href": "projects/Mobile poultry processing/index.html",
-    "title": "Mobile Poultry Processing on Nantucket",
-    "section": "",
-    "text": "Institution: Worcester Polytechnic Institute, Worcester, MA\nLocation: Nantucket, MA\nTimeline: October 2022 to December 2022\nTools: Google Suite\nProject Publication: View the project\nRole: Researcher and Analyst"
-  },
-  {
-    "objectID": "projects/Mobile poultry processing/index.html#overview",
-    "href": "projects/Mobile poultry processing/index.html#overview",
-    "title": "Mobile Poultry Processing on Nantucket",
+    "objectID": "projects/wpi-dataviz-cultures/index.html#overview",
+    "href": "projects/wpi-dataviz-cultures/index.html#overview",
+    "title": "Data Visualization Analysis Across Cultures",
     "section": "Overview",
-    "text": "Overview\nThe goal of this project was to develop a plan and supporting materials for the nonprofit Sustainable Nantucket to use in negotiating with the Nantucket Board of Health and other entities for the approval and implementation of a mobile poultry processing unit (MPPU). The MPPU is intended to encourage sustainable poultry farming on the island.\nTo inform this work, our team observed an MPPU in operation on Martha’s Vineyard and evaluated the regulatory requirements, farmer interest, operational logistics, and estimated costs specific to Nantucket. We conducted community research and interviews, which showed sufficient farmer interest to proceed. Based on these findings, we recommended the type of MPPU that Sustainable Nantucket should consider purchasing and implementing.\nIn addition, wedeveloped a financial plan and an operating manual for the MPPU, and compiled materials to support regulatory approval at both the state and local levels. Finally, we presented our findings and recommendations on local broadcasting networks to share the results with the wider Nantucket community in the hopes that one day it will be implemented."
+    "text": "Overview\nThis was a senior major qualifying project at Worcester Polytechnic Institute that examined data visualizations across non-WEIRD cultures, meaning cultures outside the Western, Educated, Industrialized, Rich, and Democratic populations from which most research draws.\nTo conduct this analysis, we used APIs and algorithms to collect data visualizations from a range of cultures and to analyze them. We implemented custom Python scripts to scrape color and language information from the collected visualizations and their associated websites, allowing us to examine how design choices and linguistic context vary across cultural settings."
   },
   {
-    "objectID": "projects/index.html",
-    "href": "projects/index.html",
-    "title": "Projects",
+    "objectID": "projects/Career evaluations product/index.html",
+    "href": "projects/Career evaluations product/index.html",
+    "title": "Career Evaluations Product",
     "section": "",
-    "text": "Career Evaluations Product\n\n\n\nPython\n\nQuarto Site Creation\n\nAnalysis\n\nResearch\n\n\n\nA research project analyzing job postingdata to evaluate analyst career paths by extracting insights and trends using Python.\n\n\n\nJan 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nData Visualization Analysis Across Cultures\n\n\n\nPython\n\nWeb scraping\n\nAPIs\n\nResearch\n\n\n\nA research project collecting and analyzing data visualizations from non-WEIRD cultures, extracting color and language information with Python.\n\n\n\nApr 30, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nMobile Poultry Processing on Nantucket\n\n\n\nResearch\n\nInterviews\n\nAnalysis\n\n\n\nA research project in collaboration and support of the non-profit Sustainable Nantucket with the intent of developing a plan to mobile poultry processing.\n\n\n\nDec 1, 2022\n\n\n\n\n\n\nNo matching items"
+    "text": "Institution: Boston University - Metropolitan College, Boston, MA\nTimeline: September 2026 to October 2026\nTools: Python, Quarto, GitHub\nProject Publication: View the project\nRole: Researcher and Data Analyst"
+  },
+  {
+    "objectID": "projects/Career evaluations product/index.html#overview",
+    "href": "projects/Career evaluations product/index.html#overview",
+    "title": "Career Evaluations Product",
+    "section": "Overview",
+    "text": "Overview\nStudents finishing an analytics degree face a job market that appears uniform from the outside but is not. Job titles overlap, postings list long and inconsistent skill requirements, and the same title can mean very different work in different industries. As a result, a candidate deciding where to apply has no structured way to determine which industry best rewards their current profile, which skills would most improve their employment chances, or what compensation and location trade-offs they are likely to face.\nThe deliverable for this project is a career evaluation product for job seekers, not a general labor-market report. Every analysis included here serves a specific purpose: helping applicants decide where to apply, what to learn next, and how to position themselves for BI/Data Analyst roles in NAICS 523.\nTo build this product, we first established market baselines to ground the analysis in the current landscape of BI/Data Analyst roles. We then created a visual theme to present the findings clearly and consistently, and we identified final recommendations that translate the analysis into actionable guidance for job seekers. Finally, we performed site requirement checking and testing to confirm that the finished product met its specifications and functioned as intended."
   },
   {
     "objectID": "index.html",
@@ -61,6 +54,27 @@
     "title": "Katie Bowles",
     "section": "Highlights",
     "text": "Highlights\nI recently completed developement of a labor detail dashboard that brings together six years of data for more than 20,000 employees. It assists management at every level in identifying trends efficiently while making informed decisions to optimize production and delivery while supporting more effective analysis in workforce planning and resource allocation."
+  },
+  {
+    "objectID": "experience.html",
+    "href": "experience.html",
+    "title": "Experience & Education",
+    "section": "",
+    "text": "November 2026 to Present\n\n\n\n\nGeneral Dynamics Electric Boat, Groton, CT\n\n\nLead development of data-driven financial tools and dashboards that turn labor, billing, and project data into actionable insights for Finance stakeholders.\nDrive digital transformation efforts across Finance, partnering with cross-functional teams to define reporting requirements and modernize analytics.\n\n\n\nJune 2024 to November 2026\n\n\n\n\nGeneral Dynamics Electric Boat, Groton, CT\n\n\nDeveloped a labor detail dashboard integrating 6 years of data for 30,000+ employees, enabling time-saving trend analysis for management at all levels.\nExtracted, analyzed, and modeled large datasets with SQL to build and maintain interactive and exploratory Power BI dashboards and reports.\nSupported Oracle EBS processes (project setup, SQL querying, billing) and distributed accurate, timely financial reports to cross-functional teams.\nSupported SOX control processes and narrative development.Supported and led digital transformation efforts across the Finance organization.\n\n\n\n\n\nJune 2023 to August 2023\n\n\n\n\nGeneral Dynamics Electric Boat, Groton, CT\n\n\nBuilt Power BI reports that present analytics in a clear, intuitive way.\nBuilt customized dynamic distributions and charts to support business processes.\n\n\n\n\n\nAugust 2022 to May 2024\n\n\n\n\nWorcester Polytechnic Institute, Gordon Library, Worcester, MA\n\n\nSupervised student employees and library functions.\nSupported student research and studies.\n\n\n\n\n\nOctober 2020 to June 2022\n\n\n\n\nWorcester Polytechnic Institute, Gordon Library, Worcester, MA\n\n\nSupported student research and studies.\n\n\n\n\n\n\n\n\n\n\nJanuary 2026 to May 2027 (expected)\n\n\n\n\nBoston University, Boston, MA\n\nRelevant coursework: Business Analytics Foundations, Financial Concepts, Enterprise Risk Analytics, Big Data and Cloud Analytics for Business, Data Mining for Business Analytics.\n\n\n\n\nAugust 2020 to May 2024\n\n\n\n\nWorcester Polytechnic Institute, Worcester, MA\n\nRelevant coursework: Modeling and Data Analysis, Computational Data Intelligence, Data Analysis for Decision Making, Business Data Management, Machine Learning, Artificial Intelligence, Cloud Data Analytics.\n\n\n\nDownload my resume (PDF)"
+  },
+  {
+    "objectID": "experience.html#experience",
+    "href": "experience.html#experience",
+    "title": "Experience & Education",
+    "section": "",
+    "text": "November 2026 to Present\n\n\n\n\nGeneral Dynamics Electric Boat, Groton, CT\n\n\nLead development of data-driven financial tools and dashboards that turn labor, billing, and project data into actionable insights for Finance stakeholders.\nDrive digital transformation efforts across Finance, partnering with cross-functional teams to define reporting requirements and modernize analytics.\n\n\n\nJune 2024 to November 2026\n\n\n\n\nGeneral Dynamics Electric Boat, Groton, CT\n\n\nDeveloped a labor detail dashboard integrating 6 years of data for 30,000+ employees, enabling time-saving trend analysis for management at all levels.\nExtracted, analyzed, and modeled large datasets with SQL to build and maintain interactive and exploratory Power BI dashboards and reports.\nSupported Oracle EBS processes (project setup, SQL querying, billing) and distributed accurate, timely financial reports to cross-functional teams.\nSupported SOX control processes and narrative development.Supported and led digital transformation efforts across the Finance organization.\n\n\n\n\n\nJune 2023 to August 2023\n\n\n\n\nGeneral Dynamics Electric Boat, Groton, CT\n\n\nBuilt Power BI reports that present analytics in a clear, intuitive way.\nBuilt customized dynamic distributions and charts to support business processes.\n\n\n\n\n\nAugust 2022 to May 2024\n\n\n\n\nWorcester Polytechnic Institute, Gordon Library, Worcester, MA\n\n\nSupervised student employees and library functions.\nSupported student research and studies.\n\n\n\n\n\nOctober 2020 to June 2022\n\n\n\n\nWorcester Polytechnic Institute, Gordon Library, Worcester, MA\n\n\nSupported student research and studies.\n\n\n\n\n\n\n\n\n\n\nJanuary 2026 to May 2027 (expected)\n\n\n\n\nBoston University, Boston, MA\n\nRelevant coursework: Business Analytics Foundations, Financial Concepts, Enterprise Risk Analytics, Big Data and Cloud Analytics for Business, Data Mining for Business Analytics.\n\n\n\n\nAugust 2020 to May 2024\n\n\n\n\nWorcester Polytechnic Institute, Worcester, MA\n\nRelevant coursework: Modeling and Data Analysis, Computational Data Intelligence, Data Analysis for Decision Making, Business Data Management, Machine Learning, Artificial Intelligence, Cloud Data Analytics.\n\n\n\nDownload my resume (PDF)"
+  },
+  {
+    "objectID": "experience.html#education",
+    "href": "experience.html#education",
+    "title": "Experience & Education",
+    "section": "",
+    "text": "January 2026 to May 2027 (expected)\n\n\n\n\nBoston University, Boston, MA\n\nRelevant coursework: Business Analytics Foundations, Financial Concepts, Enterprise Risk Analytics, Big Data and Cloud Analytics for Business, Data Mining for Business Analytics.\n\n\n\n\nAugust 2020 to May 2024\n\n\n\n\nWorcester Polytechnic Institute, Worcester, MA\n\nRelevant coursework: Modeling and Data Analysis, Computational Data Intelligence, Data Analysis for Decision Making, Business Data Management, Machine Learning, Artificial Intelligence, Cloud Data Analytics.\n\n\n\nDownload my resume (PDF)"
   },
   {
     "objectID": "skills.html",
@@ -98,52 +112,38 @@
     "text": "Areas of Focus\n\n\nDashboard and report development\nFinancial reporting\nData modeling\nDigital transformation\nSOX control support\nMachine learning\nCloud data analytics"
   },
   {
-    "objectID": "projects/Career evaluations product/index.html",
-    "href": "projects/Career evaluations product/index.html",
-    "title": "Career Evaluations Product",
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
     "section": "",
-    "text": "Institution: Boston University - Metropolitan College, Boston, MA\nTimeline: September 2026 to October 2026\nTools: Python, Quarto, GitHub\nProject Publication: View the project\nRole: Researcher and Data Analyst"
+    "text": "I’m happy to talk about analytics, financial reporting, or opportunities. The best way to reach me is through email at kmbowles0@outlook.com.\nEmail Me (kmbowles0 at outlook dot com) Download Resume (PDF)"
   },
   {
-    "objectID": "projects/Career evaluations product/index.html#overview",
-    "href": "projects/Career evaluations product/index.html#overview",
-    "title": "Career Evaluations Product",
+    "objectID": "contact.html#elsewhere",
+    "href": "contact.html#elsewhere",
+    "title": "Contact",
+    "section": "Elsewhere",
+    "text": "Elsewhere\n\nLinkedIn \nGitHub"
+  },
+  {
+    "objectID": "projects/Mobile poultry processing/index.html",
+    "href": "projects/Mobile poultry processing/index.html",
+    "title": "Mobile Poultry Processing on Nantucket",
+    "section": "",
+    "text": "Institution: Worcester Polytechnic Institute, Worcester, MA\nLocation: Nantucket, MA\nTimeline: October 2022 to December 2022\nTools: Google Suite, Microsoft Office, Interviews, Research\nProject Publication: View the project\nRole: Researcher and Analyst"
+  },
+  {
+    "objectID": "projects/Mobile poultry processing/index.html#overview",
+    "href": "projects/Mobile poultry processing/index.html#overview",
+    "title": "Mobile Poultry Processing on Nantucket",
     "section": "Overview",
-    "text": "Overview\nStudents finishing an analytics degree face a job market that appears uniform from the outside but is not. Job titles overlap, postings list long and inconsistent skill requirements, and the same title can mean very different work in different industries. As a result, a candidate deciding where to apply has no structured way to determine which industry best rewards their current profile, which skills would most improve their employment chances, or what compensation and location trade-offs they are likely to face.\nThe deliverable for this project is a career evaluation product for job seekers, not a general labor-market report. Every analysis included here serves a specific purpose: helping applicants decide where to apply, what to learn next, and how to position themselves for BI/Data Analyst roles in NAICS 523.\nTo build this product, we first established market baselines to ground the analysis in the current landscape of BI/Data Analyst roles. We then created a visual theme to present the findings clearly and consistently, and we identified final recommendations that translate the analysis into actionable guidance for job seekers. Finally, we performed site requirement checking and testing to confirm that the finished product met its specifications and functioned as intended."
+    "text": "Overview\nThe goal of this project was to develop a plan and supporting materials for the nonprofit Sustainable Nantucket to use in negotiating with the Nantucket Board of Health and other entities for the approval and implementation of a mobile poultry processing unit (MPPU). The MPPU is intended to encourage sustainable poultry farming on the island.\nTo inform this work, our team observed an MPPU in operation on Martha’s Vineyard and evaluated the regulatory requirements, farmer interest, operational logistics, and estimated costs specific to Nantucket. We conducted community research and interviews, which showed sufficient farmer interest to proceed. Based on these findings, we recommended the type of MPPU that Sustainable Nantucket should consider purchasing and implementing.\nIn addition, wedeveloped a financial plan and an operating manual for the MPPU, and compiled materials to support regulatory approval at both the state and local levels. Finally, we presented our findings and recommendations on local broadcasting networks to share the results with the wider Nantucket community in the hopes that one day it will be implemented."
   },
   {
-    "objectID": "projects/wpi-dataviz-cultures/index.html",
-    "href": "projects/wpi-dataviz-cultures/index.html",
-    "title": "Data Visualization Analysis Across Cultures",
+    "objectID": "projects/index.html",
+    "href": "projects/index.html",
+    "title": "Projects",
     "section": "",
-    "text": "Institution: Worcester Polytechnic Institute, Worcester, MA\nTimeline: August 2023 to April 2024\nTools: Python, APIs\nProject Publication: View the project\nRole: Researcher and Data Analyst"
-  },
-  {
-    "objectID": "projects/wpi-dataviz-cultures/index.html#overview",
-    "href": "projects/wpi-dataviz-cultures/index.html#overview",
-    "title": "Data Visualization Analysis Across Cultures",
-    "section": "Overview",
-    "text": "Overview\nThis was a senior major qualifying project at Worcester Polytechnic Institute that examined data visualizations across non-WEIRD cultures, meaning cultures outside the Western, Educated, Industrialized, Rich, and Democratic populations from which most research draws.\nTo conduct this analysis, we used APIs and algorithms to collect data visualizations from a range of cultures and to analyze them. We implemented custom Python scripts to scrape color and language information from the collected visualizations and their associated websites, allowing us to examine how design choices and linguistic context vary across cultural settings."
-  },
-  {
-    "objectID": "experience.html",
-    "href": "experience.html",
-    "title": "Experience & Education",
-    "section": "",
-    "text": "November 2026 to Present\n\n\n\n\nGeneral Dynamics Electric Boat, Groton, CT\n\n\nLead development of data-driven financial tools and dashboards that turn labor, billing, and project data into actionable insights for Finance stakeholders.\nDrive digital transformation efforts across Finance, partnering with cross-functional teams to define reporting requirements and modernize analytics.\n\n\n\nJune 2024 to November 2026\n\n\n\n\nGeneral Dynamics Electric Boat, Groton, CT\n\n\nDeveloped a labor detail dashboard integrating 6 years of data for 30,000+ employees, enabling time-saving trend analysis for management at all levels.\nExtracted, analyzed, and modeled large datasets with SQL to build and maintain interactive and exploratory Power BI dashboards and reports.\nSupported Oracle EBS processes (project setup, SQL querying, billing) and distributed accurate, timely financial reports to cross-functional teams.\nSupported SOX control processes and narrative development.Supported and led digital transformation efforts across the Finance organization.\n\n\n\n\n\nJune 2023 to August 2023\n\n\n\n\nGeneral Dynamics Electric Boat, Groton, CT\n\n\nBuilt Power BI reports that present analytics in a clear, intuitive way.\nBuilt customized dynamic distributions and charts to support business processes.\n\n\n\n\n\nAugust 2022 to May 2024\n\n\n\n\nWorcester Polytechnic Institute, Gordon Library, Worcester, MA\n\n\nSupervised student employees and library functions.\nSupported student research and studies.\n\n\n\n\n\nOctober 2020 to June 2022\n\n\n\n\nWorcester Polytechnic Institute, Gordon Library, Worcester, MA\n\n\nSupported student research and studies.\n\n\n\n\n\n\n\n\n\n\nJanuary 2026 to May 2027 (expected)\n\n\n\n\nBoston University, Boston, MA\n\nRelevant coursework: Business Analytics Foundations, Financial Concepts, Enterprise Risk Analytics, Big Data and Cloud Analytics for Business, Data Mining for Business Analytics.\n\n\n\n\nAugust 2020 to May 2024\n\n\n\n\nWorcester Polytechnic Institute, Worcester, MA\n\nRelevant coursework: Modeling and Data Analysis, Computational Data Intelligence, Data Analysis for Decision Making, Business Data Management, Machine Learning, Artificial Intelligence, Cloud Data Analytics.\n\n\n\nDownload my resume (PDF)"
-  },
-  {
-    "objectID": "experience.html#experience",
-    "href": "experience.html#experience",
-    "title": "Experience & Education",
-    "section": "",
-    "text": "November 2026 to Present\n\n\n\n\nGeneral Dynamics Electric Boat, Groton, CT\n\n\nLead development of data-driven financial tools and dashboards that turn labor, billing, and project data into actionable insights for Finance stakeholders.\nDrive digital transformation efforts across Finance, partnering with cross-functional teams to define reporting requirements and modernize analytics.\n\n\n\nJune 2024 to November 2026\n\n\n\n\nGeneral Dynamics Electric Boat, Groton, CT\n\n\nDeveloped a labor detail dashboard integrating 6 years of data for 30,000+ employees, enabling time-saving trend analysis for management at all levels.\nExtracted, analyzed, and modeled large datasets with SQL to build and maintain interactive and exploratory Power BI dashboards and reports.\nSupported Oracle EBS processes (project setup, SQL querying, billing) and distributed accurate, timely financial reports to cross-functional teams.\nSupported SOX control processes and narrative development.Supported and led digital transformation efforts across the Finance organization.\n\n\n\n\n\nJune 2023 to August 2023\n\n\n\n\nGeneral Dynamics Electric Boat, Groton, CT\n\n\nBuilt Power BI reports that present analytics in a clear, intuitive way.\nBuilt customized dynamic distributions and charts to support business processes.\n\n\n\n\n\nAugust 2022 to May 2024\n\n\n\n\nWorcester Polytechnic Institute, Gordon Library, Worcester, MA\n\n\nSupervised student employees and library functions.\nSupported student research and studies.\n\n\n\n\n\nOctober 2020 to June 2022\n\n\n\n\nWorcester Polytechnic Institute, Gordon Library, Worcester, MA\n\n\nSupported student research and studies.\n\n\n\n\n\n\n\n\n\n\nJanuary 2026 to May 2027 (expected)\n\n\n\n\nBoston University, Boston, MA\n\nRelevant coursework: Business Analytics Foundations, Financial Concepts, Enterprise Risk Analytics, Big Data and Cloud Analytics for Business, Data Mining for Business Analytics.\n\n\n\n\nAugust 2020 to May 2024\n\n\n\n\nWorcester Polytechnic Institute, Worcester, MA\n\nRelevant coursework: Modeling and Data Analysis, Computational Data Intelligence, Data Analysis for Decision Making, Business Data Management, Machine Learning, Artificial Intelligence, Cloud Data Analytics.\n\n\n\nDownload my resume (PDF)"
-  },
-  {
-    "objectID": "experience.html#education",
-    "href": "experience.html#education",
-    "title": "Experience & Education",
-    "section": "",
-    "text": "January 2026 to May 2027 (expected)\n\n\n\n\nBoston University, Boston, MA\n\nRelevant coursework: Business Analytics Foundations, Financial Concepts, Enterprise Risk Analytics, Big Data and Cloud Analytics for Business, Data Mining for Business Analytics.\n\n\n\n\nAugust 2020 to May 2024\n\n\n\n\nWorcester Polytechnic Institute, Worcester, MA\n\nRelevant coursework: Modeling and Data Analysis, Computational Data Intelligence, Data Analysis for Decision Making, Business Data Management, Machine Learning, Artificial Intelligence, Cloud Data Analytics.\n\n\n\nDownload my resume (PDF)"
+    "text": "Career Evaluations Product\n\n\n\nPython\n\nQuarto Site Creation\n\nAnalysis\n\nResearch\n\n\n\nA research project analyzing job postingdata to evaluate analyst career paths by extracting insights and trends using Python.\n\n\n\nJan 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nData Visualization Analysis Across Cultures\n\n\n\nPython\n\nWeb scraping\n\nAPIs\n\nResearch\n\n\n\nA research project collecting and analyzing data visualizations from non-WEIRD cultures, extracting color and language information with Python.\n\n\n\nApr 30, 2024\n\n\n\n\n\n\n\n\n\n\n\n\n\nMobile Poultry Processing on Nantucket\n\n\n\nResearch\n\nInterviews\n\nAnalysis\n\n\n\nA research project in collaboration and support of the non-profit Sustainable Nantucket with the intent of developing a plan to mobile poultry processing.\n\n\n\nDec 1, 2022\n\n\n\n\n\n\nNo matching items"
   }
 ]
