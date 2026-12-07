@@ -1,7 +1,6 @@
 project:
   type: website
 
-# Skip re-running code on CI; re-renders only when you change a code cell.
 execute:
   freeze: auto
 
@@ -10,9 +9,8 @@ resources:
 
 website:
   title: "Katie Bowles"
-  # TODO: replace with your real URL once the repo exists, e.g. https://katiebowles.github.io/portfolio
-  site-url: "https://YOUR-GITHUB-USERNAME.github.io/YOUR-REPO"
-  description: "Portfolio of Katie Bowles: financial applications business analyst, data scientist, and Applied Business Analytics graduate student."
+  site-url: "https://kmbowles00.github.io/portfolio/"
+  description: "Portfolio of Katie Bowles: senior financial applications business analyst, data scientist, and Applied Business Analytics graduate student."
   favicon: images/favicon.svg
   open-graph: true
   twitter-card: true
@@ -45,7 +43,3 @@ format:
     smooth-scroll: true
     link-external-newwindow: true
     email-obfuscation: javascript
-.left-bullets ul {
-  text-align: left;
-  display: inline-block; /* Keeps the list block centered while left-aligning text */
-}
