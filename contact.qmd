@@ -5,7 +5,7 @@ title: "Contact"
 I'm happy to talk about analytics, financial reporting, or opportunities. The best way to reach me is through email at kmbowles0@outlook.com.
 
 [Email Me](mailto:kmbowles0@outlook.com){.btn-rose}
-[Download Resume (PDF)](assets/Resume%20(2).pdf.pdf){.btn-soft download="Katie_Bowles_Resume.pdf"}
+[Download Resume (PDF)](assets/Resume%20(2).pdf){.btn-soft download="Katie_Bowles_Resume.pdf"}
 
 ## Elsewhere
 

@@ -118,4 +118,4 @@ Relevant coursework: Modeling and Data Analysis, Computational Data Intelligence
 
 :::
 
-[Download my resume (PDF)](assets/Resume%20(2).pdf.pdf){.btn-rose download="Katie_Bowles_Resume.pdf"}
+[Download My Resume (PDF)](assets/Resume%20(2).pdf){.btn-rose download="Katie_Bowles_Resume.pdf"}
